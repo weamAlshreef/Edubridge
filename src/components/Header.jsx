@@ -7,14 +7,14 @@ export default function Header() {
         <nav className='navbar'>
             <a href="#" className='logo'>Edubridge</a>
             <ul>
-                <li><a href="/">Home</a></li>
-                <li><a href="/Courses">Courses</a></li>
-                <li><a href="/Reviews">Reviews</a></li>
-                <li><a href="/JoinUs">Contact</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
             <div className="account">
-                <a href="/JoinUs" className='login'>Login</a>
-                <a href="/JoinUs" className='btn-join'>
+                <a href="#" className='login'>Login</a>
+                <a href="#" className='btn-join'>
                     Join Us <span><FaArrowRightLong /></span>
                     </a>
             </div>
